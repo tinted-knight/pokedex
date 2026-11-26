@@ -3,9 +3,6 @@
   <component name="FrameworkDetectionExcludesConfiguration">
     <type id="android" />
   </component>
-  <component name="GithubDefaultAccount">
-    <option name="defaultAccountId" value="186e92a0-f6fd-4e05-9557-420cbfcd1407" />
-  </component>
   <component name="GoImports">
     <option name="excludedPackages">
       <array>

@@ -6,11 +6,18 @@ analyzer:
     - android/**
     - ios/**
     - web/**
+  errors:
+    discarded_futures: info
+    unawaited_futures: warning
+    unused_import: warning
+    unnecessary_import: warning
+    duplicate_import: warning
 
 formatter:
   trailing_commas: preserve
 
 linter:
   rules:
-    # avoid_print: false  # Uncomment to disable the `avoid_print` rule
-    # prefer_single_quotes: true  # Uncomment to enable the `prefer_single_quotes` rule
+    discarded_futures: true
+    await_only_futures: true
+    unawaited_futures: true
